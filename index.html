@@ -3,193 +3,740 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="robots" content="noindex, nofollow">
-<title>Privacy Notice — OriAI</title>
+<title>Workforce Privacy Notice — ORI.AI LTD</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #ffffff;
-    --fg: #1a1a1a;
-    --muted: #6b7280;
-    --rule: #e5e7eb;
-    --accent: #2563eb;
-    --code-bg: #f3f4f6;
+    --ink: #0f1117;
+    --paper: #f8f7f3;
+    --rule: #d6d2c8;
+    --accent: #1a3a5c;
+    --accent-light: #e8eef4;
+    --muted: #6b6860;
+    --tag-bg: #eef2f7;
+    --serif: 'DM Serif Display', Georgia, serif;
+    --sans: 'DM Sans', system-ui, sans-serif;
   }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #0b0c0e;
-      --fg: #e8e8e8;
-      --muted: #9ca3af;
-      --rule: #1f2328;
-      --accent: #60a5fa;
-      --code-bg: #14171b;
-    }
-  }
-  * { box-sizing: border-box; }
-  html, body { margin: 0; padding: 0; }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
   body {
-    background: var(--bg);
-    color: var(--fg);
-    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    font-size: 16px;
-    line-height: 1.65;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-weight: 300;
+    font-size: 15px;
+    line-height: 1.75;
     -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
   }
-  .wrap {
-    max-width: 720px;
-    margin: 0 auto;
-    padding: 64px 24px 96px;
-  }
+
+  /* ── Header ── */
   header {
-    border-bottom: 1px solid var(--rule);
-    padding-bottom: 24px;
-    margin-bottom: 40px;
+    background: var(--accent);
+    color: #fff;
+    padding: 56px 0 48px;
   }
-  .brand {
-    font-size: 13px;
-    letter-spacing: 0.12em;
+  .header-inner {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 40px;
+  }
+  .org-label {
+    font-family: var(--sans);
+    font-weight: 500;
+    font-size: 11px;
+    letter-spacing: 0.18em;
     text-transform: uppercase;
-    color: var(--muted);
-    margin-bottom: 12px;
+    opacity: 0.65;
+    margin-bottom: 16px;
   }
-  h1 {
-    font-size: 32px;
-    line-height: 1.25;
-    margin: 0 0 8px;
-    font-weight: 600;
-    letter-spacing: -0.01em;
+  header h1 {
+    font-family: var(--serif);
+    font-size: clamp(28px, 4vw, 40px);
+    font-weight: 400;
+    line-height: 1.15;
+    margin-bottom: 10px;
   }
-  .meta {
-    color: var(--muted);
-    font-size: 14px;
+  header h1 em { font-style: italic; opacity: 0.75; }
+  .header-sub {
+    font-size: 13px;
+    opacity: 0.6;
+    margin-top: 6px;
+  }
+  .header-meta {
+    margin-top: 28px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .badge {
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 4px;
+    padding: 4px 12px;
+    font-size: 12px;
+    letter-spacing: 0.04em;
+  }
+
+  /* ── Layout ── */
+  main {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 56px 40px 80px;
+  }
+
+  /* ── Scope bar ── */
+  .scope-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 48px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .scope-pill {
+    background: var(--accent-light);
+    color: var(--accent);
+    border-radius: 20px;
+    padding: 5px 14px;
+    font-size: 12.5px;
+    font-weight: 500;
+  }
+
+  /* ── Sections ── */
+  section { margin-bottom: 48px; }
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+  .section-num {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 28px;
+    color: var(--accent);
+    line-height: 1;
+    flex-shrink: 0;
   }
   h2 {
-    font-size: 18px;
-    margin: 40px 0 12px;
-    font-weight: 600;
-    letter-spacing: -0.005em;
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 20px;
+    color: var(--ink);
+    line-height: 1.3;
   }
-  p { margin: 0 0 16px; }
-  ul {
-    padding-left: 22px;
-    margin: 0 0 16px;
+  h3 {
+    font-family: var(--sans);
+    font-weight: 500;
+    font-size: 13.5px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 24px 0 10px;
   }
-  li { margin-bottom: 6px; }
-  a {
-    color: var(--accent);
-    text-decoration: none;
+  p { margin-bottom: 14px; color: #2a2a2a; }
+  p:last-child { margin-bottom: 0; }
+
+  /* ── Org detail card ── */
+  .detail-card {
+    background: #fff;
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    overflow: hidden;
   }
-  a:hover { text-decoration: underline; }
-  code {
-    background: var(--code-bg);
-    padding: 2px 6px;
-    border-radius: 4px;
-    font-size: 0.92em;
-    font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace;
+  .detail-row {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    border-bottom: 1px solid var(--rule);
   }
-  .callout {
-    border-left: 3px solid var(--accent);
+  .detail-row:last-child { border-bottom: none; }
+  .detail-label {
     padding: 12px 16px;
-    background: var(--code-bg);
-    border-radius: 4px;
-    margin: 24px 0;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--muted);
+    background: #fafaf8;
+    border-right: 1px solid var(--rule);
+  }
+  .detail-value {
+    padding: 12px 18px;
     font-size: 14px;
+  }
+
+  /* ── Data category lists ── */
+  .data-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .data-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 14px;
+  }
+  .data-list li::before {
+    content: '';
+    display: block;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--accent);
+    flex-shrink: 0;
+    margin-top: 8px;
+  }
+
+  /* ── Processing table ── */
+  .processing-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.5px;
+    background: #fff;
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .processing-table thead tr {
+    background: var(--accent);
+    color: #fff;
+  }
+  .processing-table thead th {
+    padding: 12px 14px;
+    text-align: left;
+    font-weight: 500;
+    font-size: 12px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  .processing-table tbody tr:nth-child(even) { background: #fafaf8; }
+  .processing-table tbody tr:hover { background: var(--accent-light); transition: background 0.15s; }
+  .processing-table td {
+    padding: 11px 14px;
+    border-top: 1px solid var(--rule);
+    vertical-align: top;
+    line-height: 1.5;
+  }
+  .basis-tag {
+    display: inline-block;
+    background: var(--tag-bg);
+    color: var(--accent);
+    border-radius: 4px;
+    padding: 2px 8px;
+    font-size: 11.5px;
+    font-weight: 500;
+    white-space: nowrap;
+  }
+
+  /* ── Retention table ── */
+  .retention-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    background: #fff;
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .retention-table thead tr { background: var(--accent); color: #fff; }
+  .retention-table thead th {
+    padding: 12px 16px;
+    text-align: left;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  .retention-table tbody tr:nth-child(even) { background: #fafaf8; }
+  .retention-table td {
+    padding: 11px 16px;
+    border-top: 1px solid var(--rule);
+  }
+  .retention-table td:last-child {
+    font-weight: 500;
+    color: var(--accent);
+  }
+
+  /* ── Rights grid ── */
+  .rights-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 12px;
+  }
+  .right-card {
+    background: #fff;
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    padding: 18px 18px 16px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+  .right-card:hover {
+    border-color: var(--accent);
+    box-shadow: 0 2px 10px rgba(26,58,92,0.08);
+  }
+  .right-name {
+    font-family: var(--sans);
+    font-weight: 500;
+    font-size: 13px;
+    color: var(--accent);
+    margin-bottom: 6px;
+  }
+  .right-desc {
+    font-size: 13px;
+    color: #444;
+    line-height: 1.5;
+  }
+
+  /* ── ICO / Contact box ── */
+  .contact-box {
+    background: #fff;
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .contact-row {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    border-bottom: 1px solid var(--rule);
+  }
+  .contact-row:last-child { border-bottom: none; }
+  .contact-label {
+    padding: 11px 16px;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--muted);
+    background: #fafaf8;
+    border-right: 1px solid var(--rule);
+  }
+  .contact-value {
+    padding: 11px 18px;
+    font-size: 14px;
+  }
+  .contact-value a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--rule); }
+  .contact-value a:hover { border-color: var(--accent); }
+
+  /* ── Info callout ── */
+  .callout {
+    background: var(--accent-light);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 6px 6px 0;
+    padding: 14px 18px;
+    font-size: 14px;
+    color: #2a2a2a;
+    margin-top: 16px;
+  }
+
+  /* ── Divider ── */
+  .divider {
+    border: none;
+    border-top: 1px solid var(--rule);
+    margin: 8px 0 32px;
+  }
+
+  /* ── Footer ── */
+  footer {
+    border-top: 1px solid var(--rule);
+    padding: 24px 40px;
+    max-width: 860px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 12px;
     color: var(--muted);
   }
-  footer {
-    margin-top: 64px;
-    padding-top: 24px;
-    border-top: 1px solid var(--rule);
-    font-size: 13px;
-    color: var(--muted);
+
+  @media (max-width: 600px) {
+    main, footer { padding-left: 20px; padding-right: 20px; }
+    .header-inner { padding: 0 20px; }
+    .detail-row { grid-template-columns: 1fr; }
+    .detail-label { border-right: none; border-bottom: 1px solid var(--rule); }
+    .contact-row { grid-template-columns: 1fr; }
+    .contact-label { border-right: none; border-bottom: 1px solid var(--rule); }
+    .rights-grid { grid-template-columns: 1fr; }
+    .processing-table { font-size: 12.5px; }
+    .processing-table thead th, .processing-table td { padding: 9px 10px; }
   }
 </style>
 </head>
 <body>
-<main class="wrap">
 
-  <header>
-    <div class="brand">OriAI</div>
-    <h1>Privacy Notice</h1>
-    <div class="meta">Effective date: 3 June 2026 &middot; Version 1.0</div>
-  </header>
+<header>
+  <div class="header-inner">
+    <p class="org-label">ORI.AI LTD &nbsp;·&nbsp; Data Protection</p>
+    <h1>Workforce Privacy Notice<br><em>For Employees, Workers &amp; Independent Contractors</em></h1>
+    <div class="header-meta">
+      <span class="badge">Version 1.1</span>
+      <span class="badge">Last Updated: 19 May 2026</span>
+      <span class="badge">ICO Reg. ZB894965</span>
+    </div>
+  </div>
+</header>
 
-  <p>This notice explains how <strong>OriAI</strong> ("we", "us", "our") collects, uses, and protects personal information when you interact with our websites, products, and services (collectively, the "Services"). It is provided in accordance with the UK General Data Protection Regulation (UK GDPR) and the Data Protection Act 2018.</p>
+<main>
 
-  <div class="callout">
-    Controller of record: OriAI &middot; Registered in the United Kingdom &middot; Contact: <a href="mailto:privacy@oriai.uk">privacy@oriai.uk</a>
+  <!-- Scope pills -->
+  <div class="scope-bar">
+    <span class="scope-pill">Employees</span>
+    <span class="scope-pill">Zero-Hours Workers</span>
+    <span class="scope-pill">Agency Workers</span>
+    <span class="scope-pill">Independent Contractors</span>
+    <span class="scope-pill">Consultants</span>
   </div>
 
-  <h2>1. Information we collect</h2>
-  <p>We collect information that is strictly necessary to provide and improve the Services. Categories include:</p>
-  <ul>
-    <li><strong>Account data</strong> — name, email address, and authentication identifiers you provide when registering.</li>
-    <li><strong>Usage data</strong> — interactions with the Services, including pages visited, features used, and timestamps.</li>
-    <li><strong>Technical data</strong> — IP address, browser type, device type, operating system, and language preferences.</li>
-    <li><strong>Content you submit</strong> — files, prompts, queries, or other materials you upload or generate through the Services.</li>
-    <li><strong>Communications</strong> — messages you send to support, feedback, and survey responses.</li>
-  </ul>
+  <!-- 1. Who We Are -->
+  <section>
+    <div class="section-head">
+      <span class="section-num">1</span>
+      <h2>Who We Are</h2>
+    </div>
+    <hr class="divider">
+    <div class="detail-card">
+      <div class="detail-row">
+        <div class="detail-label">Organisation</div>
+        <div class="detail-value">ORI.AI LTD</div>
+      </div>
+      <div class="detail-row">
+        <div class="detail-label">Registered Address</div>
+        <div class="detail-value">158 Shelford Road, Trumpington, Cambridge, England, CB2 9NE</div>
+      </div>
+      <div class="detail-row">
+        <div class="detail-label">Company Number</div>
+        <div class="detail-value">15528903</div>
+      </div>
+      <div class="detail-row">
+        <div class="detail-label">ICO Registration</div>
+        <div class="detail-value">ZB894965</div>
+      </div>
+    </div>
+    <p style="margin-top:16px;">ORI.AI LTD (referred to in this Notice as <strong>"we"</strong>, <strong>"us"</strong> or <strong>"our"</strong>) is the data controller responsible for your personal data collected during recruitment, onboarding, and the course of your engagement with us.</p>
+  </section>
 
-  <h2>2. How we use your information</h2>
-  <p>We process personal data only where we have a lawful basis to do so. Typical purposes include:</p>
-  <ul>
-    <li>Delivering, maintaining, and securing the Services (legitimate interests / contract).</li>
-    <li>Authenticating users and preventing fraud or abuse (legitimate interests).</li>
-    <li>Communicating with you about service updates, security alerts, and administrative matters (contract).</li>
-    <li>Improving product quality, performance, and developing new features (legitimate interests).</li>
-    <li>Complying with legal, regulatory, and tax obligations (legal obligation).</li>
-  </ul>
+  <!-- 2. About This Notice -->
+  <section>
+    <div class="section-head">
+      <span class="section-num">2</span>
+      <h2>About This Notice</h2>
+    </div>
+    <hr class="divider">
+    <p>This Notice applies to all individuals whose personal data we collect and process in connection with their engagement with us, including those engaged under a contract of employment, under a worker agreement (including agency workers and zero-hours workers), and under a contract for services whether as an individual or through a personal service company.</p>
+    <p>This Notice applies from the point at which you first interact with us as part of the recruitment process, and continues throughout the course of your engagement and for an appropriate period thereafter. We may update this Notice from time to time. We will inform you of any material changes.</p>
+  </section>
 
-  <h2>3. Sharing and disclosure</h2>
-  <p>We do not sell personal data. We share information only with:</p>
-  <ul>
-    <li><strong>Service providers</strong> bound by contract to process data on our behalf (e.g. hosting, analytics, payment processing).</li>
-    <li><strong>Authorities</strong> when required by law, court order, or to protect the rights, safety, and property of OriAI or others.</li>
-    <li><strong>Successors</strong> in the event of a merger, acquisition, or asset transfer, subject to the same privacy commitments.</li>
-  </ul>
+  <!-- 3. What Personal Data We Collect -->
+  <section>
+    <div class="section-head">
+      <span class="section-num">3</span>
+      <h2>What Personal Data We Collect</h2>
+    </div>
+    <hr class="divider">
 
-  <h2>4. International transfers</h2>
-  <p>Where personal data is transferred outside the United Kingdom, we rely on appropriate safeguards such as the UK International Data Transfer Agreement, the UK Addendum to the EU Standard Contractual Clauses, or an adequacy decision recognised by the UK.</p>
+    <h3>3.1 Recruitment Stage</h3>
+    <ul class="data-list">
+      <li>Full name, contact details (email address, telephone number, postal address)</li>
+      <li>CV, covering letter, work history, qualifications, and professional references</li>
+      <li>Right to work documentation (e.g. passport, visa, biometric residence permit)</li>
+      <li>Information provided during interviews or assessments</li>
+      <li>Full UK driving licence including the DVLA check code (where applicable)</li>
+      <li>Diversity monitoring data (collected separately and on a voluntary basis)</li>
+    </ul>
 
-  <h2>5. Data retention</h2>
-  <p>Personal data is retained only for as long as necessary to fulfil the purposes set out in this notice, satisfy legal obligations, resolve disputes, and enforce our agreements. Retention periods vary by data category and are reviewed periodically.</p>
+    <h3>3.2 Onboarding and Engagement Stage</h3>
+    <ul class="data-list">
+      <li>National Insurance number</li>
+      <li>Bank account details (for payroll / fee payment purposes)</li>
+      <li>Emergency contact information</li>
+      <li>Tax and pension information (P45, student loan status, pension opt-in/opt-out)</li>
+      <li>Passport (photo page), passport number and expiry date</li>
+      <li>Current visa category and expiry date; eVisa / UKVI account confirmation (where applicable)</li>
+      <li>Driving licence (photo and number, expiry date, and driving experience in months) — where the role involves driving</li>
+      <li>Proof of address (within 3 months) — where the role involves on-road vehicle testing</li>
+      <li>Right to work verification documents (as required by law)</li>
+      <li>Photograph (where required for access or ID badge purposes)</li>
+      <li>Health information relevant to workplace adjustments or statutory sick pay (where applicable)</li>
+    </ul>
 
-  <h2>6. Security</h2>
-  <p>We implement technical and organisational measures appropriate to the risk, including encryption in transit, access controls, audit logging, and regular security reviews. No system is perfectly secure, and we cannot guarantee absolute security of information transmitted to us.</p>
+    <h3>3.3 Independent Contractors</h3>
+    <ul class="data-list">
+      <li>Business name and company registration number (where applicable)</li>
+      <li>VAT registration number (where applicable)</li>
+      <li>IR35 status determination information</li>
+      <li>Professional indemnity insurance details (where applicable)</li>
+    </ul>
+  </section>
 
-  <h2>7. Your rights</h2>
-  <p>Subject to applicable law, you have the right to:</p>
-  <ul>
-    <li>Access the personal data we hold about you.</li>
-    <li>Request correction of inaccurate or incomplete data.</li>
-    <li>Request erasure of your data ("right to be forgotten").</li>
-    <li>Restrict or object to certain processing activities.</li>
-    <li>Request portability of data you provided.</li>
-    <li>Withdraw consent where processing is based on consent.</li>
-    <li>Lodge a complaint with the UK Information Commissioner's Office (<a href="https://ico.org.uk/" target="_blank" rel="noopener">ico.org.uk</a>).</li>
-  </ul>
-  <p>To exercise these rights, contact <a href="mailto:privacy@oriai.uk">privacy@oriai.uk</a>. We will respond within one calendar month.</p>
+  <!-- 4. How and Why We Use Your Personal Data -->
+  <section>
+    <div class="section-head">
+      <span class="section-num">4</span>
+      <h2>How and Why We Use Your Personal Data</h2>
+    </div>
+    <hr class="divider">
+    <p>The table below sets out the purposes for which we process your personal data, the categories of data involved, and the lawful basis we rely on under the UK GDPR.</p>
 
-  <h2>8. Cookies and similar technologies</h2>
-  <p>The Services may use cookies and similar technologies for authentication, preference storage, security, and analytics. You can control cookies through your browser settings. Disabling cookies may affect functionality.</p>
+    <div style="overflow-x:auto; margin-top:20px;">
+    <table class="processing-table">
+      <thead>
+        <tr>
+          <th>Purpose</th>
+          <th>Type of Data</th>
+          <th>Lawful Basis</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Recruitment and selection</td>
+          <td>Identity, contact, CV, qualifications, interview notes</td>
+          <td><span class="basis-tag">Art. 6(1)(f)</span> Legitimate interests / <span class="basis-tag">Art. 6(1)(b)</span> Pre-contractual steps</td>
+        </tr>
+        <tr>
+          <td>Right to work verification</td>
+          <td>Passport, visa, biometric residence permit</td>
+          <td><span class="basis-tag">Art. 6(1)(c)</span> Legal obligation — Immigration, Asylum and Nationality Act 2006</td>
+        </tr>
+        <tr>
+          <td>Setting up payroll and processing remuneration</td>
+          <td>Bank details, NI number, tax information</td>
+          <td><span class="basis-tag">Art. 6(1)(b)</span> Contract performance / <span class="basis-tag">Art. 6(1)(c)</span> Legal obligation</td>
+        </tr>
+        <tr>
+          <td>Pension auto-enrolment</td>
+          <td>Identity, NI number, salary</td>
+          <td><span class="basis-tag">Art. 6(1)(c)</span> Legal obligation — Pensions Act 2008</td>
+        </tr>
+        <tr>
+          <td>Administering your contract of engagement</td>
+          <td>All engagement-related data</td>
+          <td><span class="basis-tag">Art. 6(1)(b)</span> Contract performance</td>
+        </tr>
+        <tr>
+          <td>Compliance with employment and tax law</td>
+          <td>Identity, financial, tax data</td>
+          <td><span class="basis-tag">Art. 6(1)(c)</span> Legal obligation</td>
+        </tr>
+        <tr>
+          <td>Health and safety management</td>
+          <td>Health data (special category)</td>
+          <td><span class="basis-tag">Art. 9(2)(b)</span> Legal obligation / Substantial public interest</td>
+        </tr>
+        <tr>
+          <td>Diversity monitoring</td>
+          <td>Diversity data (voluntary, anonymised)</td>
+          <td><span class="basis-tag">Art. 6(1)(a)</span> Consent / Legitimate interests</td>
+        </tr>
+        <tr>
+          <td>IR35 status assessment (Contractors)</td>
+          <td>Contract terms, working practices</td>
+          <td><span class="basis-tag">Art. 6(1)(c)</span> Legal obligation — ITEPA 2003</td>
+        </tr>
+        <tr>
+          <td>Reference checks</td>
+          <td>References provided / obtained</td>
+          <td><span class="basis-tag">Art. 6(1)(f)</span> Legitimate interests</td>
+        </tr>
+        <tr>
+          <td>Immigration status monitoring and Sponsor Licence compliance</td>
+          <td>Passport, visa category and expiry date, eVisa / UKVI account status</td>
+          <td><span class="basis-tag">Art. 6(1)(f)</span> Legitimate interests — visa expiry monitoring, right to work continuity, and preparation for Sponsor Licence obligations</td>
+        </tr>
+        <tr>
+          <td>On-road vehicle testing operational management (road test drivers only)</td>
+          <td>Proof of address (within 3 months), driving licence details</td>
+          <td><span class="basis-tag">Art. 6(1)(f)</span> Legitimate interests — driver traceability, vehicle asset protection, and duty of care during on-road and cross-border testing operations</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
 
-  <h2>9. Children's privacy</h2>
-  <p>The Services are not directed at individuals under the age of 13. We do not knowingly collect personal data from children. If you believe a child has provided us with personal data, please contact us so we can take appropriate action.</p>
+    <div class="callout">Where we rely on legitimate interests as our lawful basis, we have carried out a Legitimate Interests Assessment (LIA) to ensure our interests are not overridden by your rights and interests. You may request a copy of the LIA by contacting us.</div>
+  </section>
 
-  <h2>10. Changes to this notice</h2>
-  <p>We may update this notice from time to time. Material changes will be communicated through the Services or by email where appropriate. The effective date at the top of this page indicates when the current version took effect.</p>
+  <!-- 5. Special Category Data -->
+  <section>
+    <div class="section-head">
+      <span class="section-num">5</span>
+      <h2>Special Category Data</h2>
+    </div>
+    <hr class="divider">
+    <p>Certain categories of personal data require additional protection under UK GDPR (Article 9). These include health data, ethnic origin, and similar sensitive characteristics.</p>
+    <p>Where we collect special category data (for example, health information for the purpose of making reasonable adjustments, or diversity monitoring data), we will do so on one or more of the following additional bases:</p>
+    <ul class="data-list" style="margin-top:10px;">
+      <li>With your explicit consent <span class="basis-tag">Art. 9(2)(a)</span></li>
+      <li>For the purposes of carrying out obligations in the field of employment law <span class="basis-tag">Art. 9(2)(b)</span></li>
+      <li>Where processing is necessary for reasons of substantial public interest <span class="basis-tag">Art. 9(2)(g)</span></li>
+    </ul>
+    <p style="margin-top:14px;">We will always inform you at the point of collection when we are requesting special category data and the basis on which we are relying.</p>
+  </section>
 
-  <h2>11. Contact</h2>
-  <p>For privacy enquiries, requests, or concerns:</p>
-  <ul>
-    <li>Email: <a href="mailto:privacy@oriai.uk">privacy@oriai.uk</a></li>
-    <li>Postal: OriAI, United Kingdom</li>
-  </ul>
+  <!-- 6. Who We Share Your Data With -->
+  <section>
+    <div class="section-head">
+      <span class="section-num">6</span>
+      <h2>Who We Share Your Data With</h2>
+    </div>
+    <hr class="divider">
+    <p>We may share your personal data with the following categories of third parties, where necessary:</p>
+    <ul class="data-list" style="margin-top:10px;">
+      <li>HM Revenue &amp; Customs (HMRC) — for tax and National Insurance purposes</li>
+      <li>Pension providers — for auto-enrolment and pension administration</li>
+      <li>Payroll providers — for processing your remuneration</li>
+      <li>Background screening providers — for right to work and reference checks</li>
+      <li>Occupational health providers — where relevant to your engagement</li>
+      <li>Legal and professional advisers — where required in connection with your engagement</li>
+      <li>Government and regulatory authorities — where required by law</li>
+    </ul>
+    <p style="margin-top:16px;">We require all third parties to respect the security of your personal data and to treat it in accordance with the law. We do not allow our third-party service providers to use your personal data for their own purposes; they may only process your personal data for specified purposes and in accordance with our instructions.</p>
+  </section>
 
-  <footer>
-    &copy; 2026 OriAI. All rights reserved. &middot; This page is informational and does not constitute legal advice.
-  </footer>
+  <!-- 7. International Transfers -->
+  <section>
+    <div class="section-head">
+      <span class="section-num">7</span>
+      <h2>International Transfers</h2>
+    </div>
+    <hr class="divider">
+    <p>We do not routinely transfer your personal data outside of the United Kingdom. If we do so in future, we will ensure that appropriate safeguards are in place in accordance with UK GDPR, such as the use of the International Data Transfer Agreement (IDTA) or equivalent adequacy mechanisms. If you require further information about any transfer, please contact us.</p>
+  </section>
+
+  <!-- 8. Retention -->
+  <section>
+    <div class="section-head">
+      <span class="section-num">8</span>
+      <h2>How Long We Keep Your Data</h2>
+    </div>
+    <hr class="divider">
+    <p>We will only retain your personal data for as long as necessary to fulfil the purposes for which it was collected, including satisfying any legal, regulatory, accounting, or reporting requirements.</p>
+
+    <div style="overflow-x:auto; margin-top:20px;">
+    <table class="retention-table">
+      <thead>
+        <tr>
+          <th>Category</th>
+          <th>Retention Period</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Unsuccessful applicants</td><td>6 months from decision date</td></tr>
+        <tr><td>Employee / Worker records</td><td>6 years from end of engagement</td></tr>
+        <tr><td>Payroll and financial records</td><td>6 years (HMRC requirement)</td></tr>
+        <tr><td>Right to work documents</td><td>Duration of engagement + 2 years</td></tr>
+        <tr><td>Health and safety records</td><td>As required by applicable legislation</td></tr>
+        <tr><td>Contractor records</td><td>6 years from end of engagement</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <p style="margin-top:14px;">In some circumstances, we may anonymise your personal data so that it can no longer be associated with you, in which case we may retain such information indefinitely.</p>
+  </section>
+
+  <!-- 9. Your Rights -->
+  <section>
+    <div class="section-head">
+      <span class="section-num">9</span>
+      <h2>Your Rights</h2>
+    </div>
+    <hr class="divider">
+    <p>Under UK GDPR, you have the following rights in relation to your personal data:</p>
+
+    <div class="rights-grid" style="margin-top:20px;">
+      <div class="right-card">
+        <div class="right-name">Right of Access</div>
+        <div class="right-desc">Request a copy of the personal data we hold about you.</div>
+      </div>
+      <div class="right-card">
+        <div class="right-name">Right to Rectification</div>
+        <div class="right-desc">Request correction of inaccurate or incomplete data.</div>
+      </div>
+      <div class="right-card">
+        <div class="right-name">Right to Erasure</div>
+        <div class="right-desc">Request deletion of your data in certain circumstances.</div>
+      </div>
+      <div class="right-card">
+        <div class="right-name">Right to Restriction</div>
+        <div class="right-desc">Request that we restrict processing of your data.</div>
+      </div>
+      <div class="right-card">
+        <div class="right-name">Right to Portability</div>
+        <div class="right-desc">Request transfer of your data in a machine-readable format (where applicable).</div>
+      </div>
+      <div class="right-card">
+        <div class="right-name">Right to Object</div>
+        <div class="right-desc">Object to processing based on legitimate interests.</div>
+      </div>
+      <div class="right-card">
+        <div class="right-name">Right to Withdraw Consent</div>
+        <div class="right-desc">Where processing is based on consent, withdraw it at any time without affecting prior processing.</div>
+      </div>
+    </div>
+
+    <div class="callout" style="margin-top:20px;">To exercise any of these rights, please contact us. We will respond within one calendar month of receipt of your request. We may need to verify your identity before processing your request. Please note that some rights are not absolute and may be subject to exemptions under applicable law.</div>
+  </section>
+
+  <!-- 10. Right to Complain -->
+  <section>
+    <div class="section-head">
+      <span class="section-num">10</span>
+      <h2>Right to Complain</h2>
+    </div>
+    <hr class="divider">
+    <p>You have the right to make a complaint at any time to the Information Commissioner's Office (ICO), the UK supervisory authority for data protection issues.</p>
+
+    <div class="contact-box" style="margin-top:16px;">
+      <div class="contact-row">
+        <div class="contact-label">ICO Website</div>
+        <div class="contact-value"><a href="https://www.ico.org.uk" target="_blank">www.ico.org.uk</a></div>
+      </div>
+      <div class="contact-row">
+        <div class="contact-label">ICO Helpline</div>
+        <div class="contact-value">0303 123 1113</div>
+      </div>
+      <div class="contact-row">
+        <div class="contact-label">ICO Address</div>
+        <div class="contact-value">Information Commissioner's Office, Wycliffe House, Water Lane, Wilmslow, Cheshire, SK9 5AF</div>
+      </div>
+    </div>
+
+    <p style="margin-top:14px;">We would, however, appreciate the chance to deal with your concerns before you approach the ICO, so please do contact us in the first instance.</p>
+  </section>
+
+  <!-- 11. Contact Us -->
+  <section>
+    <div class="section-head">
+      <span class="section-num">11</span>
+      <h2>Contact Us</h2>
+    </div>
+    <hr class="divider">
+    <p>If you have any questions about this Privacy Notice, or wish to exercise any of your rights, please contact:</p>
+
+    <div class="contact-box" style="margin-top:16px;">
+      <div class="contact-row">
+        <div class="contact-label">Name</div>
+        <div class="contact-value">Haze Wang</div>
+      </div>
+      <div class="contact-row">
+        <div class="contact-label">Email</div>
+        <div class="contact-value"><a href="mailto:info@oriai.uk">info@oriai.uk</a></div>
+      </div>
+      <div class="contact-row">
+        <div class="contact-label">Post</div>
+        <div class="contact-value">158 Shelford Road, Trumpington, Cambridge, England, CB2 9NE</div>
+      </div>
+    </div>
+  </section>
 
 </main>
+
+<footer>
+  <span>ORI.AI LTD &nbsp;·&nbsp; Company No. 15528903 &nbsp;·&nbsp; ICO Reg. ZB894965</span>
+  <span>Version 1.1 &nbsp;·&nbsp; Last Updated: 19 May 2026</span>
+</footer>
+
 </body>
 </html>
